@@ -230,6 +230,7 @@
 .video-grid .video-thumb .vp-ig-caption { position:absolute; bottom:12px; left:8px; right:8px; text-align:center; color:#fff; font-size:12px; font-weight:600; text-shadow:0 1px 5px #000; }
 .video-grid .video-thumb:focus-visible { outline:3px solid #fff; outline-offset:-5px; }
 </style>
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon.png">
 </head>
 <body class="vp-page vp-home vp-index">
 <div class="vp-topbar">
@@ -294,6 +295,12 @@
     <span class="service-tag">🪪 Visa Assistance</span>
   </div>
 
+<!-- vp-wheel-enquiry-v1 -->
+<style>
+#vp-quarter .vq-enquire{position:absolute;inset:0;z-index:2;display:block;cursor:pointer;touch-action:manipulation;background:transparent;box-shadow:none;transform:none}
+#vp-quarter .vq-enquire:focus-visible{outline:3px solid white;outline-offset:-5px;border-radius:inherit}
+#vp-quarter .vq-wheel{clip-path:circle(100% at 0 100%)}
+</style>
 <!-- VacationPe quarter wheel v5 cinematic start -->
 <section id="vp-quarter" data-mood="summer" aria-label="Seasonal travel inspiration">
  <div class="vq-frame">
@@ -302,6 +309,7 @@
 <div class="vq-scene"><img src="images/singapore.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/singapore.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
 <div class="vq-scene"><img src="images/switzerland.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/switzerland.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
   <div class="vq-tint" aria-hidden="true"></div>
+  <a class="vq-enquire" href="contact.html?dest=Bali" aria-label="Show next destination, Bali, and open its enquiry form" title="Explore the next destination and enquire"></a>
   <button type="button" class="vq-wheel" aria-label="Maldives, summer escape. Show next destination">
    <span class="vq-glass" aria-hidden="true"></span>
    <svg class="vq-svg" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><defs><linearGradient id="vq-g0" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#a3fff1" stop-opacity=".95"/><stop offset="1" stop-color="#17a99e" stop-opacity=".76"/></linearGradient>
@@ -313,7 +321,6 @@
 <path class="vq-arrow" d="M 356.51 381.32 A 357 357 0 0 0 122.10 64.53 L 130.65 41.04 L 5.51 84.05 L 85.51 165.08 L 93.71 142.52 A 274 274 0 0 1 273.62 385.66 Z" fill="url(#vq-g3)" transform="rotate(270 0 400)"/></g></svg>
    <span class="vq-copy"><span class="vq-name">Maldives</span><span class="vq-season">Summer escape</span><span class="vq-line"></span></span>
   </button>
-  <button class="vq-pause" type="button" aria-label="Pause automatic rotation and video" title="Pause automatic rotation and video"><span aria-hidden="true">Ⅱ</span></button>
   <span class="vq-sr" aria-live="polite"></span>
  </div>
 </section>
@@ -321,15 +328,17 @@
 (()=>{'use strict';
  const root=document.getElementById('vp-quarter');if(!root)return;
  const q=s=>root.querySelector(s),scenes=Array.from(root.querySelectorAll('.vq-scene')),videos=scenes.map(s=>s.querySelector('video'));
- const wheel=q('.vq-wheel'),pause=q('.vq-pause'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+ const wheel=q('.vq-wheel'),enquire=q('.vq-enquire'),motion=matchMedia('(prefers-reduced-motion: reduce)');
  const items=[['summer','Maldives','Summer escape'],['sunset','Bali, Indonesia','Golden-hour escape'],['night','Singapore','After dark'],['alpine','Switzerland','Alpine escape']];
- let current=0,angle=0,timer=null,visible=false,playing=!motion.matches;
+ let current=0,angle=0,timer=null,visible=false,playing=!motion.matches,navigating=false,navTimer=null;
+ const destinations=['Maldives','Bali','Singapore','Switzerland'];
+ function enquiryURL(i){return 'contact.html?dest='+encodeURIComponent(destinations[i]);}
+ function updateEnquiry(){const next=(current+1)%items.length;enquire.href=enquiryURL(next);enquire.setAttribute('aria-label','Show next destination, '+destinations[next]+', and open its enquiry form');}
+ updateEnquiry();
  const active=()=>playing&&visible&&!document.hidden;
- function fallbackTimer(ms){clearTimeout(timer);timer=null;if(active())timer=setTimeout(()=>advance(false),ms);}
+ function fallbackTimer(ms){clearTimeout(timer);timer=null;if(active()&&!navigating)timer=setTimeout(()=>advance(false),ms);}
  function sync(){
   clearTimeout(timer);timer=null;
-  const label=playing?'Pause automatic rotation and video':'Resume automatic rotation and video';
-  pause.firstElementChild.textContent=playing?'Ⅱ':'▶';pause.setAttribute('aria-label',label);pause.title=label;
   videos.forEach((v,i)=>{if(i!==current||!active())v.pause();});
   if(!active())return;
   const v=videos[current];fallbackTimer(15000);
@@ -339,11 +348,13 @@
   v.muted=true;const p=v.play();if(p)p.catch(()=>{if(v===videos[current]&&active())fallbackTimer(12000);});
  }
  function advance(manual){
+  if(navigating)return;
   const previous=videos[current];previous.pause();
   current=(current+1)%items.length;angle-=90;
   const [mood,name,season]=items[current];root.dataset.mood=mood;wheel.style.setProperty('--vq-angle',angle+'deg');
   scenes.forEach((s,i)=>s.classList.toggle('is-active',i===current));
   q('.vq-name').textContent=name;q('.vq-season').textContent=season;wheel.setAttribute('aria-label',name+', '+season+'. Show next destination');
+  updateEnquiry();
   if(manual)q('.vq-sr').textContent=name+', '+season;
   const v=videos[current];v.classList.remove('vq-playing');if(v.readyState>0)v.currentTime=0;
   sync();
@@ -353,7 +364,21 @@
   v.addEventListener('ended',()=>{if(i===current&&active())advance(false);});
   v.addEventListener('error',()=>{v.dataset.failed='yes';v.classList.remove('vq-playing');if(i===current&&active())fallbackTimer(12000);});
  });
- wheel.addEventListener('click',()=>advance(true));pause.addEventListener('click',()=>{playing=!playing;sync();});document.addEventListener('visibilitychange',sync);
+ wheel.addEventListener('click',()=>advance(true));
+ enquire.addEventListener('click',e=>{
+  if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button>0)return;
+  e.preventDefault();if(navigating)return;
+  advance(true);
+  navigating=true;clearTimeout(timer);timer=null;
+  const url=enquiryURL(current);
+  enquire.setAttribute('aria-busy','true');
+  navTimer=setTimeout(()=>window.location.assign(url),motion.matches?0:1500);
+ });
+ // Keyboard-only pause/resume alternative; no visible pause button.
+ root.addEventListener('keydown',e=>{if(e.key.toLowerCase()==='p'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!navigating){e.preventDefault();playing=!playing;sync();q('.vq-sr').textContent=playing?'Automatic rotation resumed':'Automatic rotation paused';}});
+ wheel.title='Show next destination. Press P to pause or resume autoplay.';
+ window.addEventListener('pageshow',()=>{if(navigating){clearTimeout(navTimer);navigating=false;enquire.removeAttribute('aria-busy');updateEnquiry();sync();}});
+ document.addEventListener('visibilitychange',sync);
  if(motion.addEventListener)motion.addEventListener('change',e=>{if(e.matches){playing=false;sync();}});
  if('IntersectionObserver'in window){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.15}).observe(root);}else{visible=true;sync();}sync();
 })();
@@ -506,7 +531,6 @@
   </div>
   
   <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
-<p style="text-align:center;font-size:12px;padding:8px 0;margin:0"><a style="color:inherit" href="domestic-photo-credits.html">Domestic photo credits</a></p>
 </footer>
 
   <a class="wa-float" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">💬</a>
