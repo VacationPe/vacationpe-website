@@ -10,8 +10,8 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --blue: #0077cc; --blue-dark: #005fa3; --blue-light: #e8f4fd;
-      --orange: #ff6b35; --green: #22c55e; --text: #1a1a2e;
+      --blue: #303080; --blue-dark: #1a1a65; --blue-light: #e8f4fd;
+      --orange: #862c32; --green: #22c55e; --text: #1a1a2e;
       --text-muted: #6b7280; --border: #e5e7eb; --bg: #f9fafb;
       --white: #ffffff; --shadow: 0 2px 12px rgba(0,0,0,0.08);
       --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
@@ -25,7 +25,7 @@
     .nav-links a:hover, .nav-links a.active { background: var(--blue-light); color: var(--blue); }
     .nav-cta { background: var(--blue); color: #fff !important; border-radius: 8px !important; padding: 8px 18px !important; }
     .nav-cta:hover { background: var(--blue-dark) !important; color: #fff !important; }
-    .hero { background: linear-gradient(135deg, #0f4c81 0%, #1565c0 40%, #0288d1 100%); padding: 72px 24px 80px; text-align: center; position: relative; overflow: hidden; }
+    .hero { background: linear-gradient(135deg, #14145b 0%, #24247a 40%, #303080 100%); padding: 72px 24px 80px; text-align: center; position: relative; overflow: hidden; }
     .hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
     .hero-content { position: relative; z-index: 2; }
     .hero-badge { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.15); backdrop-filter: blur(8px); color: #fff; font-size: 0.8rem; font-weight: 600; padding: 6px 14px; border-radius: 20px; margin-bottom: 20px; border: 1px solid rgba(255,255,255,0.25); }
@@ -43,7 +43,7 @@
     .suggest-label { font-size:0.74rem; color:var(--text-muted); background:var(--bg); padding:2px 8px; border-radius:20px; }
     .suggest-price { font-weight:800; font-size:0.88rem; color:var(--blue); }
     .hero-search button { background: var(--orange); color: #fff; border: none; cursor: pointer; padding: 18px 28px; font-size: 0.95rem; font-weight: 700; font-family: 'Inter', sans-serif; transition: background 0.2s; border-radius: 0 14px 14px 0; white-space: nowrap; }
-    .hero-search button:hover { background: #e85a24; }
+    .hero-search button:hover { background: #76212b; }
     .section { padding: 56px 24px; max-width: 1200px; margin: 0 auto; }
     .section-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 28px; }
     .section-title { font-family: 'Nunito', sans-serif; font-size: 1.6rem; font-weight: 800; color: var(--text); }
@@ -90,7 +90,7 @@
     .update-title { font-weight: 600; font-size: 0.92rem; line-height: 1.4; }
     .update-date { font-size: 0.75rem; color: var(--text-muted); }
     .update-arrow { color: var(--text-muted); font-size: 1rem; flex-shrink: 0; }
-    footer { background: #0f1923; color: rgba(255,255,255,0.7); padding: 56px 24px 32px; }
+    footer { background: #10103c; color: rgba(255,255,255,0.7); padding: 56px 24px 32px; }
     .footer-inner { max-width: 1200px; margin: 0 auto; }
     .footer-grid { display: grid; grid-template-columns: 2fr repeat(4, 1fr); gap: 40px; margin-bottom: 40px; }
     .footer-brand { display: flex; flex-direction: column; gap: 12px; }
@@ -124,7 +124,7 @@
 
     /* Header */
     .eq-head {
-      background: linear-gradient(135deg, #0b3d6b 0%, #1565c0 55%, #0288d1 100%);
+      background: linear-gradient(135deg, #14145b 0%, #24247a 55%, #303080 100%);
       padding: 20px 24px 16px; position: relative;
     }
     .eq-head-inner { display: flex; justify-content: space-between; align-items: flex-start; }
@@ -190,7 +190,7 @@
       transition: border-color 0.2s, box-shadow 0.2s;
     }
     .fg input:focus, .fg select:focus, .fg textarea:focus {
-      outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(0,119,204,0.1);
+      outline: none; border-color: var(--blue); box-shadow: 0 0 0 3px rgba(48,48,128,0.1);
     }
     .fg input.err, .fg select.err { border-color: #ef4444 !important; box-shadow: 0 0 0 3px rgba(239,68,68,0.12) !important; }
     .err-tip { font-size: 0.72rem; color: #ef4444; margin-top: 2px; display: block; }
@@ -241,7 +241,7 @@
       font-size: 0.88rem; font-weight: 800; font-family: 'Nunito', sans-serif;
       cursor: pointer; transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 6px;
     }
-    .btn-next:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(0,119,204,0.35); }
+    .btn-next:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(48,48,128,0.35); }
     .btn-submit {
       flex: 2; background: linear-gradient(135deg, #059669, #047857);
       color: #fff; border: none; border-radius: 10px; padding: 11px 16px;
@@ -304,33 +304,37 @@
     .na-box p strong { color: var(--text); }
     .na-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
     .btn-na-ok { background: linear-gradient(135deg, var(--blue), var(--blue-dark)); color: #fff; border: none; border-radius: 10px; padding: 11px 24px; font-size: 0.88rem; font-weight: 800; font-family: 'Nunito', sans-serif; cursor: pointer; transition: all 0.2s; }
-    .btn-na-ok:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(0,119,204,0.3); }
+    .btn-na-ok:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(48,48,128,0.3); }
   </style>
+  <link rel="stylesheet" href="site-theme.css">
+  <script src="site-nav.js" defer></script>
 </head>
-<body>
-
-<nav>
-  <a href="index.html" class="nav-logo">Vacation<span>Pe</span></a>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="index.html#destinations">Destinations</a>
-    <a href="visa.html" class="active">Visa</a>
-    <div class="nav-item-dropdown" id="blogDdVisa" style="position:relative;display:inline-block;">
-    <a href="#" id="blogToggleVisa" style="text-decoration:none;color:var(--text-muted);font-size:0.9rem;font-weight:500;padding:8px 14px;border-radius:8px;transition:all 0.2s;display:inline-block;">Blog ▾</a>
-  <div id="blogMenuVisa" style="display:none;position:absolute;top:calc(100% + 8px);left:0;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.1);min-width:220px;z-index:999;padding:6px 0;">
-    <a href="blog.html#schengen-guide" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇪🇺 Schengen Visa Guide</a>
-    <a href="blog.html#dubai-guide" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇦🇪 Dubai Visa Guide</a>
-    <a href="blog.html#japan-visa" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇯🇵 Japan Visa Guide</a>
-    <a href="blog.html#singapore-visa" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇸🇬 Singapore Visa Guide</a>
-    <a href="blog.html#thailand-visa" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇹🇭 Thailand Visa-Free Guide</a>
-    <a href="blog.html#usa-visa" style="display:block;padding:10px 16px;color:var(--text);font-size:0.88rem;text-decoration:none;">🇺🇸 US Tourist Visa Guide</a>
-  </div>
+<body class="vp-page vp-inner vp-visa">
+<div class="vp-topbar">
+  <div><a href="tel:+919998952926">📞 +91 9998952926</a><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></div>
+  <div><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div>
 </div>
-    <a href="about.html">About Us</a>
-    <a href="contact.html">Contact</a>
-    <a href="payment.html">Payment</a>
-    <a href="#" class="nav-cta" onclick="openEnquiry('');return false;">Book Now</a>
-  </div>
+<nav class="vp-nav" aria-label="Main navigation">
+  <a class="vp-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="190" height="35" data-vp-brand-sizing="v2" style="display:block !important; width:clamp(145px, 15vw, 190px) !important; max-width:100% !important; height:auto !important; max-height:38px !important; object-fit:contain; flex:none; padding:0; box-sizing:content-box;"><small>Dream.. Click.. Travel..</small></a>
+  <button type="button" class="vp-menu-toggle" aria-label="Toggle navigation" aria-controls="vp-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="vp-menu" id="vp-menu">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="visa.html" aria-current="page">Visa</a></li>
+    <li class="vp-blog"><button type="button" class="vp-blog-toggle" aria-expanded="false" aria-controls="vp-blog-menu">✎ Blog <span aria-hidden="true">▾</span></button>
+      <ul class="vp-blog-menu" id="vp-blog-menu" hidden>
+        <li><a href="blog/visa-update.html">🛂 Visa Update</a></li>
+        <li><a href="blog/rajasthan.html">🏰 Rajasthan</a></li>
+        <li><a href="blog/madhya-pradesh.html">🦁 Madhya Pradesh</a></li>
+        <li><a href="blog/kashmir.html">🏔️ Kashmir</a></li>
+        <li><a href="blog.html">Visa Guides</a></li>
+      </ul>
+    </li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="payment.html">Payment</a></li>
+    <li><a class="vp-book" href="#" onclick="openEnquiry('');return false;">💬 Book Now</a></li>
+  </ul>
 </nav>
 
 <section class="hero">
@@ -413,7 +417,18 @@
   </div>
 </div>
 
-<footer>
+<footer class="vp-footer">
+  <div class="vp-footer-grid">
+    <div><a class="vp-logo vp-footer-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="220" height="40" data-vp-brand-sizing="v2" style="display:block !important; width:220px !important; max-width:100% !important; height:auto !important; max-height:48px !important; object-fit:contain; flex:none; background:#fff; border-radius:7px; padding:5px; box-sizing:border-box;"><small>Dream.. Click.. Travel..</small></a>
+      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
+      <p>📍 Jaipur, Rajasthan, India</p>
+      <div class="vp-social"><a aria-label="WhatsApp" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a><a aria-label="Instagram" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a><a aria-label="Facebook" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a></div>
+    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="index.html">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="visa.html" aria-current="page">Visa</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="payment.html">Payment</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li>Holiday Packages</li><li>Flight Booking</li><li>Hotel Reservation</li><li>Travel Insurance</li><li>Forex Services</li><li><a href="visa.html">Visa Assistance</a></li></ul></div>
+    <div><h5>Contact Us</h5><ul><li><a href="tel:+919998952926">📞 +91 9998952926</a></li><li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li><li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
+  </div>
+  <details class="vp-extra"><summary>More visa and travel resources</summary>
   <div class="footer-inner">
     <div class="footer-grid">
       <div class="footer-brand">
@@ -435,6 +450,8 @@
       <span>Made with ❤️ for Indian Travellers</span>
     </div>
   </div>
+</details>
+  <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
 </footer>
 
 
@@ -1276,21 +1293,6 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { closeEnquiry(); closeAlert(); }
 });
 </script>
-  <script>
-  (function(){
-    var toggle = document.getElementById('blogToggleVisa');
-    var menu = document.getElementById('blogMenuVisa');
-    toggle.addEventListener('click', function(e){
-      e.preventDefault();
-      e.stopPropagation();
-      menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
-    });
-    document.addEventListener('click', function(e){
-      if (!menu.contains(e.target) && e.target !== toggle) {
-        menu.style.display = 'none';
-      }
-    });
-  })();
-</script>
+  
 </body>
 </html>

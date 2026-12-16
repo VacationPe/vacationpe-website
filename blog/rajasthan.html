@@ -9,11 +9,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --saffron:#E8650A;--saffron-light:#F5A623;--saffron-pale:#FDF3E7;
-    --maroon:#7A1A2E;--maroon-deep:#4A0D1A;--maroon-light:#C4324A;
+    --saffron:#862c32;--saffron-light:#F5A623;--saffron-pale:#FDF3E7;
+    --maroon:#76212b;--maroon-deep:#481b27;--maroon-light:#a83742;
     --sand:#D4A96A;--sand-pale:#FAF3E8;
     --gold:#C9A227;--gold-light:#E8C547;
-    --teal:#1A6B6E;--teal-light:#2A9EA3;
+    --teal:#303080;--teal-light:#6868b4;
     --cream:#FEF9F0;--dark:#1C0A05;
     --text:#2D1208;--text-mid:#6B3A1F;--text-light:#A06040;
     --border:rgba(201,162,39,.25);--border-strong:rgba(201,162,39,.5);
@@ -39,7 +39,7 @@
 
   /* HERO */
   .hero{position:relative;z-index:1;min-height:520px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:var(--maroon-deep)}
-  .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(232,101,10,.3) 0%,transparent 70%),radial-gradient(ellipse 60% 80% at 20% 50%,rgba(122,26,46,.6) 0%,transparent 70%),radial-gradient(ellipse 60% 80% at 80% 50%,rgba(122,26,46,.6) 0%,transparent 70%),linear-gradient(180deg,#2D0A15 0%,#1C0508 100%)}
+  .hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(134,44,50,.3) 0%,transparent 70%),radial-gradient(ellipse 60% 80% at 20% 50%,rgba(118,33,43,.6) 0%,transparent 70%),radial-gradient(ellipse 60% 80% at 80% 50%,rgba(118,33,43,.6) 0%,transparent 70%),linear-gradient(180deg,#1b174a 0%,#10103c 100%)}
   .hero-mandala{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:600px;height:600px;opacity:.04;animation:spin 120s linear infinite}
   @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
   .corner-ornament{position:absolute;width:80px;height:80px;opacity:.35}
@@ -82,12 +82,12 @@
   .section-title{font-family:'Josefin Sans',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron)}
   .section-line{flex:1;height:1px;background:var(--border)}
   .featured-card{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--border-strong);background:white;overflow:hidden;cursor:pointer;transition:box-shadow .3s;text-decoration:none;color:inherit}
-  .featured-card:hover{box-shadow:0 12px 48px rgba(122,26,46,.15)}
+  .featured-card:hover{box-shadow:0 12px 48px rgba(118,33,43,.15)}
   .featured-image{position:relative;min-height:380px;overflow:hidden;background:var(--maroon-deep)}
   .featured-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
   .featured-card:hover .featured-image img{transform:scale(1.04)}
   .featured-badge{position:absolute;top:1.25rem;left:1.25rem;background:var(--saffron);color:white;font-family:'Josefin Sans',sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:.35rem .75rem;z-index:3}
-  .img-gradient-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(74,13,26,.5) 0%,transparent 50%);pointer-events:none}
+  .img-gradient-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(72,27,39,.5) 0%,transparent 50%);pointer-events:none}
   .featured-body{padding:3rem 2.5rem;display:flex;flex-direction:column;justify-content:center;position:relative}
   .featured-body::before{content:'';position:absolute;top:2rem;bottom:2rem;left:0;width:3px;background:linear-gradient(180deg,var(--saffron),var(--gold),var(--maroon))}
   .article-category{font-family:'Josefin Sans',sans-serif;font-size:.6rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--saffron);margin-bottom:1rem}
@@ -106,21 +106,21 @@
   .grid-section{position:relative;z-index:1;padding:0 2rem 4rem;max-width:1300px;margin:0 auto}
   .blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:2px;background:var(--border)}
   .blog-card{background:white;cursor:pointer;transition:all .25s;text-decoration:none;color:inherit;display:flex;flex-direction:column;overflow:hidden}
-  .blog-card:hover{z-index:2;box-shadow:0 8px 40px rgba(122,26,46,.18);transform:translateY(-2px)}
+  .blog-card:hover{z-index:2;box-shadow:0 8px 40px rgba(118,33,43,.18);transform:translateY(-2px)}
   .card-image{height:210px;position:relative;overflow:hidden;background:var(--maroon-deep)}
   .card-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
   .blog-card:hover .card-image img{transform:scale(1.06)}
   .card-image-stripe{position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--saffron),var(--gold),var(--maroon-light));z-index:2}
-  .card-label{position:absolute;top:.75rem;left:.75rem;background:rgba(74,13,26,.75);backdrop-filter:blur(4px);color:var(--gold-light);font-family:'Josefin Sans',sans-serif;font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .6rem;z-index:3}
+  .card-label{position:absolute;top:.75rem;left:.75rem;background:rgba(72,27,39,.75);backdrop-filter:blur(4px);color:var(--gold-light);font-family:'Josefin Sans',sans-serif;font-size:.58rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:.25rem .6rem;z-index:3}
   .card-body{padding:1.5rem;flex:1;display:flex;flex-direction:column;border-top:1px solid var(--border)}
   .card-body .article-category{margin-bottom:.6rem}
   .card-body .article-title{font-size:1.25rem;margin-bottom:.75rem;line-height:1.25}
   .card-body .article-excerpt{font-size:1rem;margin-bottom:1rem;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
   .card-footer{display:flex;align-items:center;justify-content:space-between;padding-top:1rem;border-top:1px solid var(--border);margin-top:auto}
   .card-tag{font-family:'Josefin Sans',sans-serif;font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;padding:.25rem .6rem;border:1px solid;border-radius:1px}
-  .tag-heritage{color:var(--maroon);border-color:rgba(122,26,46,.4);background:rgba(122,26,46,.05)}
-  .tag-nature{color:var(--teal);border-color:rgba(26,107,110,.4);background:rgba(26,107,110,.05)}
-  .tag-culture{color:var(--saffron);border-color:rgba(232,101,10,.4);background:rgba(232,101,10,.07)}
+  .tag-heritage{color:var(--maroon);border-color:rgba(118,33,43,.4);background:rgba(118,33,43,.05)}
+  .tag-nature{color:var(--teal);border-color:rgba(48,48,128,.4);background:rgba(48,48,128,.05)}
+  .tag-culture{color:var(--saffron);border-color:rgba(134,44,50,.4);background:rgba(134,44,50,.07)}
   .tag-guide{color:var(--gold);border-color:rgba(201,162,39,.5);background:rgba(201,162,39,.07)}
   .tag-food{color:#8B4513;border-color:rgba(139,69,19,.4);background:rgba(139,69,19,.05)}
   .card-read-time{font-family:'Josefin Sans',sans-serif;font-size:.6rem;letter-spacing:.08em;color:var(--text-light)}
@@ -203,31 +203,37 @@
 
   /* IMAGE FALLBACK — shows gradient if image fails to load */
   .card-image img.img-fallback, .featured-image img.img-fallback {opacity:0}
-  .card-image{background:linear-gradient(135deg,#3D1A00,#7A1A2E)}
+  .card-image{background:linear-gradient(135deg,#481b27,#76212b)}
 </style>
+  <link rel="stylesheet" href="../site-theme.css">
+  <script src="../site-nav.js" defer></script>
 </head>
-<body>
-
-<!-- NAV -->
-<nav>
-  <a href="index.html" class="nav-logo">VacationPe</a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="destinations.html">Destinations</a></li>
-    <li><a href="visa.html">Visa</a></li>
-    <li class="nav-dropdown">
-      <a href="blog.html" class="active">Blog ▾</a>
-      <div class="dropdown-menu">
-        <a href="visa-update.html">🛂 Visa Update</a>
-        <a href="rajasthan.html" style="color:var(--gold-light)">🏰 Rajasthan</a>
-        <a href="madhya-pradesh.html">🦁 Madhya Pradesh</a>
-        <a href="kashmir.html">🏔️ Kashmir</a>
-      </div>
+<body class="vp-page vp-regional vp-rajasthan">
+<div class="vp-topbar">
+  <div><a href="tel:+919998952926">📞 +91 9998952926</a><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></div>
+  <div><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div>
+</div>
+<nav class="vp-nav" aria-label="Main navigation">
+  <a class="vp-logo" href="../index.html"><img class="vp-brand-image" src="../images/vacationpe-brand-logo.png" alt="VacationPe" width="190" height="35" data-vp-brand-sizing="v2" style="display:block !important; width:clamp(145px, 15vw, 190px) !important; max-width:100% !important; height:auto !important; max-height:38px !important; object-fit:contain; flex:none; padding:0; box-sizing:content-box;"><small>Dream.. Click.. Travel..</small></a>
+  <button type="button" class="vp-menu-toggle" aria-label="Toggle navigation" aria-controls="vp-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="vp-menu" id="vp-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../destinations.html">Destinations</a></li>
+    <li><a href="../visa.html">Visa</a></li>
+    <li class="vp-blog"><button type="button" class="vp-blog-toggle" aria-expanded="false" aria-controls="vp-blog-menu" data-current="true">✎ Blog <span aria-hidden="true">▾</span></button>
+      <ul class="vp-blog-menu" id="vp-blog-menu" hidden>
+        <li><a href="../blog/visa-update.html">🛂 Visa Update</a></li>
+        <li><a href="../blog/rajasthan.html" aria-current="page">🏰 Rajasthan</a></li>
+        <li><a href="../blog/madhya-pradesh.html">🦁 Madhya Pradesh</a></li>
+        <li><a href="../blog/kashmir.html">🏔️ Kashmir</a></li>
+        <li><a href="../blog.html">Visa Guides</a></li>
+      </ul>
     </li>
-    <li><a href="about.html">About Us</a></li>
-    <li><a href="contact.html">Contact</a></li>
+    <li><a href="../about.html">About Us</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+    <li><a href="../payment.html">Payment</a></li>
+    <li><a class="vp-book" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 Book Now</a></li>
   </ul>
-  <a href="https://api.whatsapp.com/send?phone=919998952926" class="nav-cta">💬 Book Now</a>
 </nav>
 
 <!-- HERO -->
@@ -685,7 +691,7 @@
         <span class="card-tag tag-guide" style="cursor:pointer" onclick="filterArticles('guide',null)">Travel Tips</span>
       </div>
     </div>
-    <div class="sidebar-card" style="text-align:center;background:var(--saffron-pale);border-color:rgba(232,101,10,.3)">
+    <div class="sidebar-card" style="text-align:center;background:var(--saffron-pale);border-color:rgba(134,44,50,.3)">
       <div style="font-size:2rem;margin-bottom:.5rem">📞</div>
       <div style="font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--maroon-deep);margin-bottom:.25rem">Talk to an Expert</div>
       <div style="font-family:'Cormorant Garamond',serif;font-size:.9rem;color:var(--text-mid);margin-bottom:1rem;font-style:italic">13+ years of Rajasthan expertise</div>
@@ -705,45 +711,19 @@
 </div>
 
 <!-- FOOTER -->
-<footer>
-  <div class="footer-inner">
-    <div>
-      <div class="footer-logo">VacationPe</div>
-      <p class="footer-tagline">Dream. Click. Travel.<br>Your trusted travel partner in Jaipur since 2019.</p>
+<footer class="vp-footer">
+  <div class="vp-footer-grid">
+    <div><a class="vp-logo vp-footer-logo" href="../index.html"><img class="vp-brand-image" src="../images/vacationpe-brand-logo.png" alt="VacationPe" width="220" height="40" data-vp-brand-sizing="v2" style="display:block !important; width:220px !important; max-width:100% !important; height:auto !important; max-height:48px !important; object-fit:contain; flex:none; background:#fff; border-radius:7px; padding:5px; box-sizing:border-box;"><small>Dream.. Click.. Travel..</small></a>
+      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
+      <p>📍 Jaipur, Rajasthan, India</p>
+      <div class="vp-social"><a aria-label="WhatsApp" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a><a aria-label="Instagram" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a><a aria-label="Facebook" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a></div>
     </div>
-    <div>
-      <div class="footer-col-title">Blog</div>
-      <ul class="footer-links">
-        <li><a href="rajasthan.html">Rajasthan</a></li>
-        <li><a href="madhya-pradesh.html">Madhya Pradesh</a></li>
-        <li><a href="kashmir.html">Kashmir</a></li>
-        <li><a href="visa-update.html">Visa Update</a></li>
-      </ul>
-    </div>
-    <div>
-      <div class="footer-col-title">Quick Links</div>
-      <ul class="footer-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="visa.html">Visa</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <div class="footer-col-title">Contact</div>
-      <ul class="footer-links">
-        <li><a href="tel:+919998952926">📞 +91 9998952926</a></li>
-        <li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li>
-        <li><a href="https://api.whatsapp.com/send?phone=919998952926">💬 WhatsApp</a></li>
-        <li><a href="https://www.instagram.com/vacationpe/">📸 Instagram</a></li>
-      </ul>
-    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="../index.html">Home</a></li><li><a href="../destinations.html">Destinations</a></li><li><a href="../visa.html">Visa</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../about.html">About Us</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../payment.html">Payment</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li>Holiday Packages</li><li>Flight Booking</li><li>Hotel Reservation</li><li>Travel Insurance</li><li>Forex Services</li><li><a href="../visa.html">Visa Assistance</a></li></ul></div>
+    <div><h5>Contact Us</h5><ul><li><a href="tel:+919998952926">📞 +91 9998952926</a></li><li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li><li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
   </div>
-  <div class="footer-bottom">
-    <span class="footer-copy">© 2026 VacationPe. Founded by Bajrang Singh Shekhawat · Est. 2019 · Jaipur, Rajasthan</span>
-    <span class="footer-copy">Made with ❤️ in Jaipur</span>
-  </div>
+  
+  <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
 </footer>
 
 <script>

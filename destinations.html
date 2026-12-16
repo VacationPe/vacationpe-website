@@ -9,7 +9,7 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --orange: #E8880A; --orange-dark: #c97408; --dark: #1a1a2e;
+      --orange: #862c32; --orange-dark: #76212b; --dark: #1a1a2e;
       --text: #333; --muted: #666; --light-bg: #f9f7f4; --white: #fff;
       --radius: 14px; --shadow: 0 4px 24px rgba(0,0,0,0.10);
     }
@@ -26,7 +26,7 @@
     .nav-links a:hover, .nav-links a.active { color: var(--orange); }
     .nav-book { background: var(--orange); color: var(--white) !important; padding: 8px 20px; border-radius: 30px; font-weight: 700 !important; }
     .nav-book:hover { background: var(--orange-dark) !important; }
-    .hero { background: linear-gradient(135deg, var(--dark) 0%, #16213e 60%, #0f3460 100%); color: var(--white); text-align: center; padding: 70px 20px 60px; }
+    .hero { background: linear-gradient(135deg, var(--dark) 0%, #14145b 60%, #24247a 100%); color: var(--white); text-align: center; padding: 70px 20px 60px; }
     .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 5vw, 52px); margin-bottom: 14px; }
     .hero p { font-size: 17px; color: #b0bec5; max-width: 520px; margin: 0 auto; }
     .tabs-wrap { display: flex; justify-content: center; gap: 12px; padding: 36px 20px 20px; flex-wrap: wrap; }
@@ -69,36 +69,34 @@
     @media (max-width: 768px) { nav { padding: 0 20px; } .nav-links { gap: 14px; } .section { padding: 10px 16px 50px; } .footer-grid { grid-template-columns: 1fr 1fr; } .topbar { display: none; } }
     @media (max-width: 500px) { .footer-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
   </style>
+  <link rel="stylesheet" href="site-theme.css">
+  <script src="site-nav.js" defer></script>
 </head>
-<body>
-
-<div class="topbar">
-  <div>
-    <a href="tel:+919998952926">📞 +91 9998952926</a>
-    <a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a>
-  </div>
-  <div>
-    <a href="https://api.whatsapp.com/send?phone=919998952926">💬 WhatsApp</a>
-    <a href="https://www.instagram.com/vacationpe/">📸 Instagram</a>
-    <a href="https://www.facebook.com/VacationPe/">📘 Facebook</a>
-  </div>
+<body class="vp-page vp-inner vp-destinations">
+<div class="vp-topbar">
+  <div><a href="tel:+919998952926">📞 +91 9998952926</a><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></div>
+  <div><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div>
 </div>
-
-<nav>
-  <div class="logo">
-    <a href="index.html" style="text-decoration:none">
-      <strong>VacationPe</strong>
-      <span>Dream.. Click.. Travel..</span>
-    </a>
-  </div>
-  <ul class="nav-links">
+<nav class="vp-nav" aria-label="Main navigation">
+  <a class="vp-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="190" height="35" data-vp-brand-sizing="v2" style="display:block !important; width:clamp(145px, 15vw, 190px) !important; max-width:100% !important; height:auto !important; max-height:38px !important; object-fit:contain; flex:none; padding:0; box-sizing:content-box;"><small>Dream.. Click.. Travel..</small></a>
+  <button type="button" class="vp-menu-toggle" aria-label="Toggle navigation" aria-controls="vp-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="vp-menu" id="vp-menu">
     <li><a href="index.html">Home</a></li>
-    <li><a href="destinations.html" class="active">Destinations</a></li>
+    <li><a href="destinations.html" aria-current="page">Destinations</a></li>
     <li><a href="visa.html">Visa</a></li>
+    <li class="vp-blog"><button type="button" class="vp-blog-toggle" aria-expanded="false" aria-controls="vp-blog-menu">✎ Blog <span aria-hidden="true">▾</span></button>
+      <ul class="vp-blog-menu" id="vp-blog-menu" hidden>
+        <li><a href="blog/visa-update.html">🛂 Visa Update</a></li>
+        <li><a href="blog/rajasthan.html">🏰 Rajasthan</a></li>
+        <li><a href="blog/madhya-pradesh.html">🦁 Madhya Pradesh</a></li>
+        <li><a href="blog/kashmir.html">🏔️ Kashmir</a></li>
+        <li><a href="blog.html">Visa Guides</a></li>
+      </ul>
+    </li>
     <li><a href="about.html">About Us</a></li>
     <li><a href="contact.html">Contact</a></li>
     <li><a href="payment.html">Payment</a></li>
-    <li><a href="https://api.whatsapp.com/send?phone=919998952926" class="nav-book">💬 Book Now</a></li>
+    <li><a class="vp-book" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 Book Now</a></li>
   </ul>
 </nav>
 
@@ -367,123 +365,123 @@
 <div class="section" id="tab-domestic">
   <div class="grid">
         <a class="card" href="contact.html?dest=Andhra Pradesh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Tirupati_temple.jpg/800px-Tirupati_temple.jpg" alt="Andhra Pradesh" loading="lazy"><div class="card-badge">🦚</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/andhra-pradesh.jpg" alt="Andhra Pradesh" loading="lazy"><div class="card-badge">🦚</div></div>
       <div class="card-body"><h3>Andhra Pradesh</h3><p>Tirupati, Araku Valley & Visakhapatnam coastline</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Arunachal Pradesh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tawang_Monastery.jpg/800px-Tawang_Monastery.jpg" alt="Arunachal Pradesh" loading="lazy"><div class="card-badge">🦅</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/arunachal-pradesh.jpg" alt="Arunachal Pradesh" loading="lazy"><div class="card-badge">🦅</div></div>
       <div class="card-body"><h3>Arunachal Pradesh</h3><p>Tawang monastery & the scenic Ziro Valley</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Assam">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Kaziranga_rhino.jpg/800px-Kaziranga_rhino.jpg" alt="Assam" loading="lazy"><div class="card-badge">🦏</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/assam.jpg" alt="Assam" loading="lazy"><div class="card-badge">🦏</div></div>
       <div class="card-body"><h3>Assam</h3><p>Kaziranga, Majuli island & Guwahati on the Brahmaputra</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Bihar">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Mahabodhi_Temple.jpg/800px-Mahabodhi_Temple.jpg" alt="Bihar" loading="lazy"><div class="card-badge">🛕</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/bihar.jpg" alt="Bihar" loading="lazy"><div class="card-badge">🛕</div></div>
       <div class="card-body"><h3>Bihar</h3><p>Bodh Gaya, Rajgir & the ancient ruins of Nalanda</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Chhattisgarh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Chitrakote_Falls.jpg/800px-Chitrakote_Falls.jpg" alt="Chhattisgarh" loading="lazy"><div class="card-badge">🌊</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/chhattisgarh.jpg" alt="Chhattisgarh" loading="lazy"><div class="card-badge">🌊</div></div>
       <div class="card-body"><h3>Chhattisgarh</h3><p>Chitrakote Falls, tribal heartland & Bastar forests</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Goa">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Goa_beach.jpg/800px-Goa_beach.jpg" alt="Goa" loading="lazy"><div class="card-badge">🏖️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/goa.jpg" alt="Goa" loading="lazy"><div class="card-badge">🏖️</div></div>
       <div class="card-body"><h3>Goa</h3><p>North Goa beaches, South Goa retreats & vibrant nightlife</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Gujarat">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Rann_of_Kutch.jpg/800px-Rann_of_Kutch.jpg" alt="Gujarat" loading="lazy"><div class="card-badge">🗿</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/gujarat.jpg" alt="Gujarat" loading="lazy"><div class="card-badge">🗿</div></div>
       <div class="card-body"><h3>Gujarat</h3><p>Statue of Unity, Rann of Kutch & Gir National Park</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Haryana">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Kurukshetra_Brahma_Sarovar.jpg/800px-Kurukshetra_Brahma_Sarovar.jpg" alt="Haryana" loading="lazy"><div class="card-badge">🌾</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/haryana.jpg" alt="Haryana" loading="lazy"><div class="card-badge">🌾</div></div>
       <div class="card-body"><h3>Haryana</h3><p>Kurukshetra's sacred ghats & Sultanpur Bird Sanctuary</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Himachal Pradesh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Rohtang_Pass.jpg/800px-Rohtang_Pass.jpg" alt="Himachal Pradesh" loading="lazy"><div class="card-badge">⛰️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/himachal-pradesh.jpg" alt="Himachal Pradesh" loading="lazy"><div class="card-badge">⛰️</div></div>
       <div class="card-body"><h3>Himachal Pradesh</h3><p>Manali, Shimla hill station & remote Spiti Valley</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Jharkhand">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Hundru_Falls.jpg/800px-Hundru_Falls.jpg" alt="Jharkhand" loading="lazy"><div class="card-badge">🌿</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/jharkhand.jpg" alt="Jharkhand" loading="lazy"><div class="card-badge">🌿</div></div>
       <div class="card-body"><h3>Jharkhand</h3><p>Netarhat hills, Deoghar pilgrimage & Betla forest</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Karnataka">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hampi_Virupaksha_Temple.jpg/800px-Hampi_Virupaksha_Temple.jpg" alt="Karnataka" loading="lazy"><div class="card-badge">🌺</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/karnataka.jpg" alt="Karnataka" loading="lazy"><div class="card-badge">🌺</div></div>
       <div class="card-body"><h3>Karnataka</h3><p>Coorg coffee estates, Hampi ruins & Chikmagalur hills</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Kerala">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Alleppey_backwaters.jpg/800px-Alleppey_backwaters.jpg" alt="Kerala" loading="lazy"><div class="card-badge">🌴</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/kerala.jpg" alt="Kerala" loading="lazy"><div class="card-badge">🌴</div></div>
       <div class="card-body"><h3>Kerala</h3><p>Munnar tea gardens, Alleppey backwaters & Wayanad</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Ladakh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Pangong_tso.jpg/800px-Pangong_tso.jpg" alt="Ladakh" loading="lazy"><div class="card-badge">🏔️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/ladakh.jpg" alt="Ladakh" loading="lazy"><div class="card-badge">🏔️</div></div>
       <div class="card-body"><h3>Ladakh</h3><p>Pangong Lake, moonscapes & ancient monastery trails</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Madhya Pradesh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Khajuraho_temple_2.jpg/800px-Khajuraho_temple_2.jpg" alt="Madhya Pradesh" loading="lazy"><div class="card-badge">🦁</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/madhya-pradesh.jpg" alt="Madhya Pradesh" loading="lazy"><div class="card-badge">🦁</div></div>
       <div class="card-body"><h3>Madhya Pradesh</h3><p>Khajuraho temples, Maheshwar ghats & Kanha tigers</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Maharashtra">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Ajanta_Caves.jpg/800px-Ajanta_Caves.jpg" alt="Maharashtra" loading="lazy"><div class="card-badge">🌆</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/maharashtra.jpg" alt="Maharashtra" loading="lazy"><div class="card-badge">🌆</div></div>
       <div class="card-body"><h3>Maharashtra</h3><p>Mahabaleshwar, Lonavala hill stations & Ajanta-Ellora caves</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Manipur">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Loktak_Lake.jpg/800px-Loktak_Lake.jpg" alt="Manipur" loading="lazy"><div class="card-badge">💧</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/manipur.jpg" alt="Manipur" loading="lazy"><div class="card-badge">💧</div></div>
       <div class="card-body"><h3>Manipur</h3><p>Loktak Lake, floating islands & serene northeast landscapes</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Meghalaya">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Living_root_bridge.jpg/800px-Living_root_bridge.jpg" alt="Meghalaya" loading="lazy"><div class="card-badge">☁️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/meghalaya.jpg" alt="Meghalaya" loading="lazy"><div class="card-badge">☁️</div></div>
       <div class="card-body"><h3>Meghalaya</h3><p>Shillong, Cherrapunji waterfalls & living root bridges</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Mizoram">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Aizawl_panorama.jpg/800px-Aizawl_panorama.jpg" alt="Mizoram" loading="lazy"><div class="card-badge">🏞️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/mizoram.jpg" alt="Mizoram" loading="lazy"><div class="card-badge">🏞️</div></div>
       <div class="card-body"><h3>Mizoram</h3><p>Aizawl's hilltop city & the scenic Reiek trek</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Nagaland">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Hornbill_Festival_Nagaland_India.jpg/800px-Hornbill_Festival_Nagaland_India.jpg" alt="Nagaland" loading="lazy"><div class="card-badge">🎋</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/nagaland.jpg" alt="Nagaland" loading="lazy"><div class="card-badge">🎋</div></div>
       <div class="card-body"><h3>Nagaland</h3><p>Kohima war memorial, Hornbill Festival & Dzukou Valley</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Odisha">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Konark_Sun_Temple.jpg/800px-Konark_Sun_Temple.jpg" alt="Odisha" loading="lazy"><div class="card-badge">🌊</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/odisha.jpg" alt="Odisha" loading="lazy"><div class="card-badge">🌊</div></div>
       <div class="card-body"><h3>Odisha</h3><p>Puri beach, Konark Sun Temple & Bhubaneswar</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Punjab">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Golden_Temple_Amritsar.jpg/800px-Golden_Temple_Amritsar.jpg" alt="Punjab" loading="lazy"><div class="card-badge">🛕</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/punjab.jpg" alt="Punjab" loading="lazy"><div class="card-badge">🛕</div></div>
       <div class="card-body"><h3>Punjab</h3><p>Golden Temple Amritsar & the iconic Wagah Border ceremony</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Rajasthan">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Jaisalmer_fort.jpg/800px-Jaisalmer_fort.jpg" alt="Rajasthan" loading="lazy"><div class="card-badge">🏰</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/rajasthan.jpg" alt="Rajasthan" loading="lazy"><div class="card-badge">🏰</div></div>
       <div class="card-body"><h3>Rajasthan</h3><p>Jaipur palaces, Udaipur lakes & Jaisalmer desert safari</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Sikkim">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Yumthang_Valley.jpg/800px-Yumthang_Valley.jpg" alt="Sikkim" loading="lazy"><div class="card-badge">🏔️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/sikkim.jpg" alt="Sikkim" loading="lazy"><div class="card-badge">🏔️</div></div>
       <div class="card-body"><h3>Sikkim</h3><p>Gangtok, Nathula Pass & Yumthang Valley of flowers</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Tamil Nadu">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Meenakshi_Amman_Temple.jpg/800px-Meenakshi_Amman_Temple.jpg" alt="Tamil Nadu" loading="lazy"><div class="card-badge">🛕</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/tamil-nadu.jpg" alt="Tamil Nadu" loading="lazy"><div class="card-badge">🛕</div></div>
       <div class="card-body"><h3>Tamil Nadu</h3><p>Ooty hills, Kodaikanal & the grand Rameswaram temple</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Telangana">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Charminar.jpg/800px-Charminar.jpg" alt="Telangana" loading="lazy"><div class="card-badge">🏯</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/telangana.jpg" alt="Telangana" loading="lazy"><div class="card-badge">🏯</div></div>
       <div class="card-body"><h3>Telangana</h3><p>Hyderabad's Charminar, biryani culture & Warangal fort</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Tripura">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Neermahal_Palace.jpg/800px-Neermahal_Palace.jpg" alt="Tripura" loading="lazy"><div class="card-badge">🏛️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/tripura.jpg" alt="Tripura" loading="lazy"><div class="card-badge">🏛️</div></div>
       <div class="card-body"><h3>Tripura</h3><p>Ujjayanta Palace, Neermahal water palace & tribal culture</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Uttar Pradesh">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/TajMahal_2012.jpg/800px-TajMahal_2012.jpg" alt="Uttar Pradesh" loading="lazy"><div class="card-badge">🕌</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/uttar-pradesh.jpg" alt="Uttar Pradesh" loading="lazy"><div class="card-badge">🕌</div></div>
       <div class="card-body"><h3>Uttar Pradesh</h3><p>Varanasi ghats, Taj Mahal Agra & Ayodhya pilgrimage</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Uttarakhand">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Kedarnath_Temple.jpg/800px-Kedarnath_Temple.jpg" alt="Uttarakhand" loading="lazy"><div class="card-badge">🌿</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/uttarakhand.jpg" alt="Uttarakhand" loading="lazy"><div class="card-badge">🌿</div></div>
       <div class="card-body"><h3>Uttarakhand</h3><p>Rishikesh yoga, Auli skiing & Nainital lake retreat</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=West Bengal">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Tea_garden_darjeeling.jpg/800px-Tea_garden_darjeeling.jpg" alt="West Bengal" loading="lazy"><div class="card-badge">🎨</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/west-bengal.jpg" alt="West Bengal" loading="lazy"><div class="card-badge">🎨</div></div>
       <div class="card-body"><h3>West Bengal</h3><p>Darjeeling tea hills, Sundarbans delta & Kolkata heritage</p><span class="card-btn">Enquire Now</span></div>
     </a>
         <a class="card" href="contact.html?dest=Kashmir">
-      <div class="card-img-wrap"><img class="card-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Dal_Lake_Kashmir.jpg/800px-Dal_Lake_Kashmir.jpg" alt="Kashmir" loading="lazy"><div class="card-badge">🏔️</div></div>
+      <div class="card-img-wrap"><img class="card-img" src="images/domestic/kashmir.jpg" alt="Kashmir" loading="lazy"><div class="card-badge">🏔️</div></div>
       <div class="card-body"><h3>Kashmir</h3><p>Heaven on Earth – Dal Lake, Gulmarg & Pahalgam</p><span class="card-btn">Enquire Now</span></div>
     </a>
   </div>
@@ -598,47 +596,20 @@
   <a class="cta-btn" href="contact.html">📩 Send Us an Enquiry →</a>
 </div>
 
-<footer>
-  <div class="footer-grid">
-    <div class="footer-logo">
-      <strong>VacationPe</strong>
-      <span>Dream.. Click.. Travel..</span>
-      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise.</p>
-      <p style="margin-top:10px">📍 Jaipur, Rajasthan, India</p>
+<footer class="vp-footer">
+  <div class="vp-footer-grid">
+    <div><a class="vp-logo vp-footer-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="220" height="40" data-vp-brand-sizing="v2" style="display:block !important; width:220px !important; max-width:100% !important; height:auto !important; max-height:48px !important; object-fit:contain; flex:none; background:#fff; border-radius:7px; padding:5px; box-sizing:border-box;"><small>Dream.. Click.. Travel..</small></a>
+      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
+      <p>📍 Jaipur, Rajasthan, India</p>
+      <div class="vp-social"><a aria-label="WhatsApp" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a><a aria-label="Instagram" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a><a aria-label="Facebook" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a></div>
     </div>
-    <div>
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="destinations.html">Destinations</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="payment.html">Payment</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Our Services</h4>
-      <ul>
-        <li><a href="#">Holiday Packages</a></li>
-        <li><a href="#">Flight Booking</a></li>
-        <li><a href="#">Hotel Reservation</a></li>
-        <li><a href="#">Travel Insurance</a></li>
-        <li><a href="#">Forex Services</a></li>
-        <li><a href="visa.html">Visa Assistance</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact Us</h4>
-      <ul>
-        <li><a href="tel:+919998952926">📞 +91 9998952926</a></li>
-        <li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li>
-        <li><a href="https://api.whatsapp.com/send?phone=919998952926">💬 WhatsApp</a></li>
-        <li><a href="https://www.instagram.com/vacationpe/">📸 Instagram</a></li>
-        <li><a href="https://www.facebook.com/VacationPe/">📘 Facebook</a></li>
-      </ul>
-    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="index.html">Home</a></li><li><a href="destinations.html" aria-current="page">Destinations</a></li><li><a href="visa.html">Visa</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="payment.html">Payment</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li>Holiday Packages</li><li>Flight Booking</li><li>Hotel Reservation</li><li>Travel Insurance</li><li>Forex Services</li><li><a href="visa.html">Visa Assistance</a></li></ul></div>
+    <div><h5>Contact Us</h5><ul><li><a href="tel:+919998952926">📞 +91 9998952926</a></li><li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li><li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
   </div>
-  <div class="footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
+  
+  <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
+<p style="text-align:center;font-size:12px;padding:8px 0;margin:0"><a style="color:inherit" href="domestic-photo-credits.html">Domestic photo credits</a></p>
 </footer>
 
 <script>
