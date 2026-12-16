@@ -9,7 +9,7 @@
   <style>
     body { font-family: Georgia, serif; color: #222; margin: 0; padding: 0; background: #fff; }
     .blog-hero {
-      background: linear-gradient(135deg, #1a472a 0%, #2d6a4f 50%, #52b788 100%);
+      background: linear-gradient(135deg, #14145b 0%, #303080 50%, #7878b8 100%);
       color: #fff;
       text-align: center;
       padding: 60px 20px 40px;
@@ -18,37 +18,52 @@
     .blog-hero h1 { font-size: 2.2rem; margin: 10px 0; }
     .blog-hero p { font-size: 1.05rem; opacity: 0.9; max-width: 600px; margin: 0 auto; }
     .article-body { max-width: 820px; margin: 40px auto; padding: 0 20px 60px; line-height: 1.9; font-size: 1.02rem; }
-    .article-body h2 { color: #1a472a; font-size: 1.5rem; margin-top: 40px; border-left: 4px solid #52b788; padding-left: 12px; }
-    .article-body h3 { color: #2d6a4f; font-size: 1.15rem; margin-top: 24px; }
+    .article-body h2 { color: #14145b; font-size: 1.5rem; margin-top: 40px; border-left: 4px solid #7878b8; padding-left: 12px; }
+    .article-body h3 { color: #303080; font-size: 1.15rem; margin-top: 24px; }
     .article-body ul { padding-left: 20px; }
     .article-body ul li { margin-bottom: 8px; }
     table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 0.95rem; }
-    th { background: #1a472a; color: #fff; padding: 10px 14px; text-align: left; }
+    th { background: #14145b; color: #fff; padding: 10px 14px; text-align: left; }
     td { padding: 9px 14px; border-bottom: 1px solid #ddd; }
     tr:nth-child(even) td { background: #f4f9f6; }
-    .cta-box { background: #f0faf4; border: 1px solid #52b788; border-radius: 8px; padding: 24px; text-align: center; margin: 40px 0; }
+    .cta-box { background: #f0faf4; border: 1px solid #7878b8; border-radius: 8px; padding: 24px; text-align: center; margin: 40px 0; }
     .cta-box p { margin: 0 0 14px; font-size: 1.05rem; }
     .cta-btn { display: inline-block; background: #25d366; color: #fff; padding: 12px 28px; border-radius: 6px; text-decoration: none; font-weight: bold; font-size: 1rem; }
     .cta-btn:hover { background: #1ebe5d; }
-    .tip-box { background: #fffbe6; border-left: 4px solid #f4a261; padding: 14px 18px; border-radius: 4px; margin: 20px 0; font-size: 0.97rem; }
+    .tip-box { background: #fffbe6; border-left: 4px solid #f4b9ae; padding: 14px 18px; border-radius: 4px; margin: 20px 0; font-size: 0.97rem; }
     footer { background: #111; color: #aaa; text-align: center; padding: 30px 20px; font-size: 0.9rem; }
-    footer a { color: #52b788; text-decoration: none; }
+    footer a { color: #7878b8; text-decoration: none; }
   </style>
+  <link rel="stylesheet" href="../site-theme.css">
+  <script src="../site-nav.js" defer></script>
 </head>
-<body>
-
-  <!-- NAV -->
-  <nav style="background:#fff; border-bottom:1px solid #eee; padding:14px 24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-    <a href="/index.html" style="font-weight:bold; font-size:1.2rem; color:#222; text-decoration:none;">VacationPe</a>
-    <div style="display:flex; gap:20px; flex-wrap:wrap; font-size:0.95rem;">
-      <a href="/index.html" style="color:#444; text-decoration:none;">Home</a>
-      <a href="/visa.html" style="color:#444; text-decoration:none;">Visa</a>
-      <a href="/destinations.html" style="color:#444; text-decoration:none;">Destinations</a>
-      <a href="/blog/visa-update.html" style="color:#1a472a; text-decoration:none; font-weight:bold;">Blog ▾</a>
-      <a href="/contact.html" style="color:#444; text-decoration:none;">Contact</a>
-      <a href="https://api.whatsapp.com/send?phone=919998952926&text=I want to plan a trip to Madhya Pradesh" target="_blank" style="background:#25d366; color:#fff; padding:7px 16px; border-radius:5px; text-decoration:none; font-weight:bold;">💬 Book Now</a>
-    </div>
-  </nav>
+<body class="vp-page vp-regional vp-madhya-pradesh">
+<div class="vp-topbar">
+  <div><a href="tel:+919998952926">📞 +91 9998952926</a><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></div>
+  <div><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div>
+</div>
+<nav class="vp-nav" aria-label="Main navigation">
+  <a class="vp-logo" href="../index.html"><img class="vp-brand-image" src="../images/vacationpe-brand-logo.png" alt="VacationPe" width="190" height="35" data-vp-brand-sizing="v2" style="display:block !important; width:clamp(145px, 15vw, 190px) !important; max-width:100% !important; height:auto !important; max-height:38px !important; object-fit:contain; flex:none; padding:0; box-sizing:content-box;"><small>Dream.. Click.. Travel..</small></a>
+  <button type="button" class="vp-menu-toggle" aria-label="Toggle navigation" aria-controls="vp-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="vp-menu" id="vp-menu">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../destinations.html">Destinations</a></li>
+    <li><a href="../visa.html">Visa</a></li>
+    <li class="vp-blog"><button type="button" class="vp-blog-toggle" aria-expanded="false" aria-controls="vp-blog-menu" data-current="true">✎ Blog <span aria-hidden="true">▾</span></button>
+      <ul class="vp-blog-menu" id="vp-blog-menu" hidden>
+        <li><a href="../blog/visa-update.html">🛂 Visa Update</a></li>
+        <li><a href="../blog/rajasthan.html">🏰 Rajasthan</a></li>
+        <li><a href="../blog/madhya-pradesh.html" aria-current="page">🦁 Madhya Pradesh</a></li>
+        <li><a href="../blog/kashmir.html">🏔️ Kashmir</a></li>
+        <li><a href="../blog.html">Visa Guides</a></li>
+      </ul>
+    </li>
+    <li><a href="../about.html">About Us</a></li>
+    <li><a href="../contact.html">Contact</a></li>
+    <li><a href="../payment.html">Payment</a></li>
+    <li><a class="vp-book" href="https://api.whatsapp.com/send?phone=919998952926&amp;text=I want to plan a trip to Madhya Pradesh" target="_blank" rel="noopener noreferrer">💬 Book Now</a></li>
+  </ul>
+</nav>
 
   <!-- HERO -->
   <div class="blog-hero">
@@ -130,16 +145,20 @@
 
   </div>
 
-  <footer>
-    <p>© 2026 VacationPe. All rights reserved. | Jaipur, Rajasthan, India</p>
-    <p>
-      <a href="/index.html">Home</a> &nbsp;|&nbsp;
-      <a href="/blog/visa-update.html">Visa Update</a> &nbsp;|&nbsp;
-      <a href="/blog/rajasthan.html">Rajasthan</a> &nbsp;|&nbsp;
-      <a href="/blog/kashmir.html">Kashmir</a> &nbsp;|&nbsp;
-      <a href="/contact.html">Contact</a>
-    </p>
-  </footer>
+  <footer class="vp-footer">
+  <div class="vp-footer-grid">
+    <div><a class="vp-logo vp-footer-logo" href="../index.html"><img class="vp-brand-image" src="../images/vacationpe-brand-logo.png" alt="VacationPe" width="220" height="40" data-vp-brand-sizing="v2" style="display:block !important; width:220px !important; max-width:100% !important; height:auto !important; max-height:48px !important; object-fit:contain; flex:none; background:#fff; border-radius:7px; padding:5px; box-sizing:border-box;"><small>Dream.. Click.. Travel..</small></a>
+      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
+      <p>📍 Jaipur, Rajasthan, India</p>
+      <div class="vp-social"><a aria-label="WhatsApp" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a><a aria-label="Instagram" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a><a aria-label="Facebook" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a></div>
+    </div>
+    <div><h5>Quick Links</h5><ul><li><a href="../index.html">Home</a></li><li><a href="../destinations.html">Destinations</a></li><li><a href="../visa.html">Visa</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../about.html">About Us</a></li><li><a href="../contact.html">Contact</a></li><li><a href="../payment.html">Payment</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li>Holiday Packages</li><li>Flight Booking</li><li>Hotel Reservation</li><li>Travel Insurance</li><li>Forex Services</li><li><a href="../visa.html">Visa Assistance</a></li></ul></div>
+    <div><h5>Contact Us</h5><ul><li><a href="tel:+919998952926">📞 +91 9998952926</a></li><li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li><li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
+  </div>
+  
+  <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
+</footer>
 
 </body>
 </html>

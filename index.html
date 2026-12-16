@@ -11,12 +11,12 @@
   <style>
     /* ── index.html only: variables & overrides not in style.css ── */
     :root {
-      --primary:    #0B2545;
-      --secondary:  #13315C;
-      --accent:     #E07B39;
-      --accent2:    #F4A261;
-      --teal:       #1B7A6F;
-      --teal-light: #2AB5A3;
+      --primary:    #14145b;
+      --secondary:  #24247a;
+      --accent:     #862c32;
+      --accent2:    #f4b9ae;
+      --teal:       #303080;
+      --teal-light: #6868b4;
       --light:      #F5F3EE;
       --cream:      #FDF8F2;
       --text:       #1A1A2E;
@@ -33,7 +33,7 @@
     .topbar-right a { margin-right: 0; margin-left: 20px; }
 
     /* NAVBAR */
-    nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.97); backdrop-filter: blur(12px); display: flex; align-items: center; justify-content: space-between; padding: 0 40px; height: 68px; box-shadow: 0 2px 20px rgba(11,37,69,0.10); border-bottom: 2px solid var(--accent); }
+    nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.97); backdrop-filter: blur(12px); display: flex; align-items: center; justify-content: space-between; padding: 0 40px; height: 68px; box-shadow: 0 2px 20px rgba(20,20,91,0.10); border-bottom: 2px solid var(--accent); }
     .logo { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 900; color: var(--primary); text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
     .logo span { color: var(--accent); }
     .logo small { font-family: 'DM Sans', sans-serif; font-size: 10px; font-weight: 400; letter-spacing: 0.18em; color: var(--muted); text-transform: uppercase; margin-top: 3px; }
@@ -53,8 +53,8 @@
     .nav-item-dropdown > a::after { content: '▾'; font-size: 11px; color: var(--muted); transition: transform 0.22s; line-height: 1; }
     .nav-item-dropdown:hover > a::after,
     .nav-item-dropdown:focus-within > a::after { transform: rotate(180deg); }
-    .dropdown-menu { position: absolute; top: calc(100% + 10px); left: 0; background: #fff; border-radius: 12px; box-shadow: 0 8px 32px rgba(11,37,69,0.14); border: 1px solid rgba(11,37,69,0.08); min-width: 210px; padding: 8px 0; list-style: none; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s; z-index: 200; }
-    .dropdown-menu::before { content: ''; position: absolute; top: -6px; left: 22px; width: 12px; height: 12px; background: #fff; border-left: 1px solid rgba(11,37,69,0.08); border-top: 1px solid rgba(11,37,69,0.08); transform: rotate(45deg); }
+    .dropdown-menu { position: absolute; top: calc(100% + 10px); left: 0; background: #fff; border-radius: 12px; box-shadow: 0 8px 32px rgba(20,20,91,0.14); border: 1px solid rgba(20,20,91,0.08); min-width: 210px; padding: 8px 0; list-style: none; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s; z-index: 200; }
+    .dropdown-menu::before { content: ''; position: absolute; top: -6px; left: 22px; width: 12px; height: 12px; background: #fff; border-left: 1px solid rgba(20,20,91,0.08); border-top: 1px solid rgba(20,20,91,0.08); transform: rotate(45deg); }
     .nav-item-dropdown:hover .dropdown-menu,
     .nav-item-dropdown:focus-within .dropdown-menu,
     .nav-item-dropdown.open .dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
@@ -64,15 +64,15 @@
     /* HERO */
     .hero { position: relative; min-height: 92vh; display: flex; align-items: center; overflow: hidden; }
     .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(11,37,69,0.88) 0%, rgba(11,37,69,0.55) 60%, rgba(26,119,111,0.3) 100%); }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(20,20,91,0.88) 0%, rgba(20,20,91,0.55) 60%, rgba(48,48,128,0.3) 100%); }
     .hero-content { position: relative; z-index: 2; max-width: 680px; padding: 0 60px; animation: fadeUp 1s ease both; }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(224,123,57,0.18); border: 1px solid rgba(224,123,57,0.5); color: var(--accent2); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 7px 16px; border-radius: 50px; margin-bottom: 22px; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(134,44,50,0.18); border: 1px solid rgba(134,44,50,0.5); color: var(--accent2); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 7px 16px; border-radius: 50px; margin-bottom: 22px; }
     .hero-content h1 { font-family: 'Playfair Display', serif; font-size: clamp(48px, 7vw, 80px); font-weight: 900; color: #fff; line-height: 1.08; margin-bottom: 20px; }
     .hero-content h1 em { font-style: italic; color: var(--accent2); display: block; }
     .hero-content p { color: rgba(255,255,255,0.82); font-size: 16px; line-height: 1.7; margin-bottom: 34px; max-width: 500px; }
     .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn-primary { background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.25s; box-shadow: 0 4px 20px rgba(224,123,57,0.4); }
+    .btn-primary { background: var(--accent); color: #fff; padding: 14px 28px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; transition: all 0.25s; box-shadow: 0 4px 20px rgba(134,44,50,0.4); }
     .btn-primary:hover { background: var(--accent2); transform: translateY(-2px); }
     .btn-outline { border: 2px solid rgba(255,255,255,0.6); color: #fff; padding: 12px 26px; border-radius: 50px; font-weight: 600; font-size: 15px; text-decoration: none; transition: all 0.25s; }
     .btn-outline:hover { background: rgba(255,255,255,0.15); border-color: #fff; }
@@ -93,7 +93,7 @@
     /* SECTIONS */
     .section { padding: 80px 40px; }
     .section-header { text-align: center; margin-bottom: 50px; }
-    .eyebrow { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 12px; background: rgba(27,122,111,0.08); padding: 5px 14px; border-radius: 50px; border: 1px solid rgba(27,122,111,0.2); }
+    .eyebrow { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal-light); margin-bottom: 12px; background: rgba(48,48,128,0.08); padding: 5px 14px; border-radius: 50px; border: 1px solid rgba(48,48,128,0.2); }
     .section-header h2 { font-family: 'Playfair Display', serif; font-size: clamp(28px, 4vw, 44px); font-weight: 900; color: var(--primary); margin-bottom: 12px; }
     .section-header p { color: var(--muted); font-size: 16px; }
 
@@ -107,8 +107,8 @@
     .dest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
     .tab-content { display: none; }
     .tab-content.active { display: grid; }
-    .dest-card { text-decoration: none; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 2px 16px rgba(11,37,69,0.08); transition: transform 0.3s, box-shadow 0.3s; }
-    .dest-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(11,37,69,0.16); }
+    .dest-card { text-decoration: none; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 2px 16px rgba(20,20,91,0.08); transition: transform 0.3s, box-shadow 0.3s; }
+    .dest-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(20,20,91,0.16); }
     .dest-card-img { overflow: hidden; height: 170px; background: var(--light); }
     .dest-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s; }
     .dest-card:hover .dest-card-img img { transform: scale(1.07); }
@@ -118,13 +118,13 @@
 
     /* REVIEWS */
     .rating-summary { display: flex; justify-content: center; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
-    .rating-badge { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px 28px; box-shadow: 0 2px 12px rgba(11,37,69,0.07); }
+    .rating-badge { display: flex; align-items: center; gap: 14px; background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 16px 28px; box-shadow: 0 2px 12px rgba(20,20,91,0.07); }
     .rating-badge .platform { font-size: 28px; }
     .rating-badge .score { font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 700; color: var(--primary); }
     .rating-badge .sub { font-size: 12px; color: var(--muted); font-weight: 500; }
     .reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
-    .review-card { background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 16px rgba(11,37,69,0.06); border: 1px solid rgba(11,37,69,0.06); transition: box-shadow 0.2s; }
-    .review-card:hover { box-shadow: 0 8px 32px rgba(11,37,69,0.12); }
+    .review-card { background: #fff; border-radius: 16px; padding: 24px; box-shadow: 0 2px 16px rgba(20,20,91,0.06); border: 1px solid rgba(20,20,91,0.06); transition: box-shadow 0.2s; }
+    .review-card:hover { box-shadow: 0 8px 32px rgba(20,20,91,0.12); }
     .reviewer-head { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
     .reviewer-avatar { width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg, var(--teal), var(--primary)); color: #fff; font-weight: 700; font-size: 16px; display: flex; align-items: center; justify-content: center; }
     .reviewer-name { font-weight: 600; color: var(--primary); font-size: 15px; }
@@ -186,54 +186,84 @@
       .nav-item-dropdown.open .dropdown-menu { display: block; }
     }
   </style>
+  <link rel="stylesheet" href="site-theme.css">
+  <script src="site-nav.js" defer></script>
+<!-- VacationPe quarter wheel v5 cinematic CSS start -->
+<style>
+#vp-quarter{--vq-bg:#103643;--vq-deep:#07232e;--vq-glow:#67e9e0;--vq-accent:#ffd28e;--vq-halo:rgba(68,224,210,.23);--vq-tint:rgba(0,83,95,.06);position:relative;isolation:isolate;overflow:hidden;padding:48px 40px 20px;background-color:#fff;background-image:none;color:#fff;font-family:'DM Sans',Arial,sans-serif}
+#vp-quarter[data-mood="sunset"]{--vq-bg:#70402c;--vq-deep:#381c16;--vq-glow:#ffb77b;--vq-accent:#ffe4ab;--vq-halo:rgba(255,151,80,.25);--vq-tint:rgba(164,64,12,.12)}
+#vp-quarter[data-mood="night"]{--vq-bg:#141f48;--vq-deep:#080f29;--vq-glow:#a0bfff;--vq-accent:#d8e4ff;--vq-halo:rgba(91,127,255,.24);--vq-tint:rgba(8,22,76,.28)}
+#vp-quarter[data-mood="alpine"]{--vq-bg:#34596c;--vq-deep:#173442;--vq-glow:#c4efff;--vq-accent:#e1f7ff;--vq-halo:rgba(171,228,255,.24);--vq-tint:rgba(28,100,145,.08)}
+#vp-quarter *{box-sizing:border-box}
+#vp-quarter .vq-frame{position:relative;isolation:isolate;overflow:hidden;width:100%;max-width:1200px;margin:0 auto;height:clamp(300px,34vw,430px);min-height:0;border:1px solid var(--vq-glow);border-radius:18px;background:var(--vq-bg);box-shadow:0 12px 34px rgba(17,32,49,.14),0 0 16px var(--vq-halo);transition:background .8s,border-color .8s,box-shadow .8s}
+#vp-quarter .vq-scene{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+#vp-quarter .vq-scene.is-active{opacity:1}
+#vp-quarter .vq-scene img,#vp-quarter .vq-scene video{width:100%;height:100%;object-fit:cover;display:block;background:transparent}
+#vp-quarter .vq-scene video{position:absolute;inset:0;opacity:0;transition:opacity .45s ease;pointer-events:none}
+#vp-quarter .vq-scene video.vq-playing{opacity:1}
+#vp-quarter .vq-tint{position:absolute;inset:0;z-index:1;pointer-events:none;background:var(--vq-tint);transition:background .8s}
+#vp-quarter .vq-wheel{position:absolute;z-index:3;left:0;bottom:0;display:block;width:min(38%,235px);aspect-ratio:1;padding:0;margin:0;border:0;background:none;border-radius:0 100% 0 0;overflow:hidden;cursor:pointer;touch-action:manipulation;color:white;text-align:left;box-shadow:none;transform:none;appearance:none;-webkit-appearance:none}
+#vp-quarter .vq-wheel:hover,#vp-quarter .vq-wheel:active{background:none;transform:none;box-shadow:none}
+#vp-quarter .vq-glass{position:absolute;inset:0;border-radius:0 100% 0 0;background:radial-gradient(circle at 0 100%,var(--vq-deep) 0%,rgba(5,20,33,.76) 36%,rgba(5,20,33,.32) 64%,transparent 75%);backdrop-filter:blur(9px) saturate(135%);-webkit-backdrop-filter:blur(9px) saturate(135%);mask-image:radial-gradient(circle at 0 100%,#000 0%,#000 56%,transparent 71%);transition:background .8s}
+#vp-quarter .vq-svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:hidden;pointer-events:none}
+#vp-quarter .vq-rotor{transform-origin:0px 400px;transform:rotate(var(--vq-angle,0deg));transition:transform .86s cubic-bezier(.22,.72,.22,1)}
+#vp-quarter .vq-arrow{stroke:rgba(237,255,255,.92);stroke-width:1.8;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(205,255,250,.7));fill-opacity:.84}
+#vp-quarter .vq-wheel:hover .vq-arrow{fill-opacity:1}
+#vp-quarter .vq-copy{position:absolute;left:7%;bottom:8%;width:65%;pointer-events:none;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+#vp-quarter .vq-name{display:block;font:700 clamp(18px,2.2vw,30px)/1.06 'Playfair Display',Georgia,serif;letter-spacing:-.035em;color:#fff;margin:0 0 9px;overflow-wrap:normal}
+#vp-quarter .vq-season{display:block;font:600 clamp(8px,.9vw,11px)/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--vq-accent);transition:color .8s}
+#vp-quarter .vq-line{display:block;width:36%;height:3px;margin-top:9px;border-radius:5px;background:var(--vq-accent);transition:background .8s}
+#vp-quarter .vq-pause{position:absolute;z-index:4;right:15px;bottom:15px;width:39px;height:39px;display:grid;place-items:center;padding:0;color:white;background:rgba(5,20,33,.42);border:1px solid rgba(255,255,255,.45);border-radius:50%;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);cursor:pointer;font:600 14px/1 Arial,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.2);transform:none}
+#vp-quarter .vq-wheel:focus-visible{outline:3px solid #fff;outline-offset:-5px}#vp-quarter .vq-pause:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#vp-quarter .vq-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:750px){#vp-quarter{padding:32px 20px 12px}#vp-quarter .vq-frame{height:clamp(245px,57vw,350px);border-radius:15px}#vp-quarter .vq-wheel{width:min(53%,200px)}#vp-quarter .vq-name{font-size:clamp(17px,3.8vw,25px)}#vp-quarter .vq-season{font-size:8px;letter-spacing:.08em}#vp-quarter .vq-line{margin-top:6px;height:2px}}
+@media(max-width:400px){#vp-quarter .vq-wheel{width:58%}}
+@media(prefers-reduced-motion:reduce){#vp-quarter,#vp-quarter *{transition:none!important;animation:none!important}}
+</style>
+<!-- VacationPe quarter wheel v5 cinematic CSS end -->
+<!-- VP Instagram card covers v1 -->
+<style>
+.video-grid .video-thumb { position:relative; isolation:isolate; overflow:hidden; }
+.video-grid .video-thumb .vp-ig-cover { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-1; display:block; }
+.video-grid .video-thumb:has(.vp-ig-cover)::before { content:""; position:absolute; inset:0; background:linear-gradient(transparent 40%,rgba(0,0,0,.5)); z-index:-1; }
+.video-grid .video-thumb .play-btn { z-index:1; }
+.video-grid .video-thumb .vp-ig-caption { position:absolute; bottom:12px; left:8px; right:8px; text-align:center; color:#fff; font-size:12px; font-weight:600; text-shadow:0 1px 5px #000; }
+.video-grid .video-thumb:focus-visible { outline:3px solid #fff; outline-offset:-5px; }
+</style>
 </head>
-<body>
-
-  <div class="topbar">
-    <div class="topbar-left">
-      <a href="tel:+919998952926">📞 +91 9998952926</a>
-      <a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a>
-    </div>
-    <div class="topbar-right">
-      <a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
-      <a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
-      <a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
-    </div>
-  </div>
-
-  <nav>
-    <a href="index.html" class="logo">Vacation<span>Pe</span><small>Dream.. Click.. Travel..</small></a>
-    <div class="hamburger"><span></span><span></span><span></span></div>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="destinations.html">Destinations</a></li>
-      <li><a href="visa.html">Visa</a></li>
-      <li class="nav-item-dropdown">
-        <a href="#" class="blog-link" id="blogToggle">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/>
-          </svg>
-          Blog
-        </a>
-        <ul class="dropdown-menu">
-          <li> <a href="/blog/visa-update.html">🛂 Visa Update</a></li>
-          <li><a href="/blog/rajasthan.html">🏰 Rajasthan</a></li>
-          <li><a href="/blog/madhya-pradesh.html">🦁 Madhya Pradesh</a></li>
-          <li><a href="/blog/kashmir.html">🏔️ Kashmir</a></li>
-        </ul>
-      </li>
-      <li><a href="about.html">About Us</a></li>
-      <li><a href="contact.html">Contact</a></li>
-      <li><a href="payment.html">Payment</a></li>
-      <li><a href="https://api.whatsapp.com/send?phone=919998952926" class="btn-nav" target="_blank" rel="noopener noreferrer">💬 Book Now</a></li>
-    </ul>
-  </nav>
+<body class="vp-page vp-home vp-index">
+<div class="vp-topbar">
+  <div><a href="tel:+919998952926">📞 +91 9998952926</a><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></div>
+  <div><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a><a href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸 Instagram</a><a href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘 Facebook</a></div>
+</div>
+<nav class="vp-nav" aria-label="Main navigation">
+  <a class="vp-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="190" height="35" data-vp-brand-sizing="v2" style="display:block !important; width:clamp(145px, 15vw, 190px) !important; max-width:100% !important; height:auto !important; max-height:38px !important; object-fit:contain; flex:none; padding:0; box-sizing:content-box;"><small>Dream.. Click.. Travel..</small></a>
+  <button type="button" class="vp-menu-toggle" aria-label="Toggle navigation" aria-controls="vp-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="vp-menu" id="vp-menu">
+    <li><a href="index.html" aria-current="page">Home</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="visa.html">Visa</a></li>
+    <li class="vp-blog"><button type="button" class="vp-blog-toggle" aria-expanded="false" aria-controls="vp-blog-menu">✎ Blog <span aria-hidden="true">▾</span></button>
+      <ul class="vp-blog-menu" id="vp-blog-menu" hidden>
+        <li><a href="blog/visa-update.html">🛂 Visa Update</a></li>
+        <li><a href="blog/rajasthan.html">🏰 Rajasthan</a></li>
+        <li><a href="blog/madhya-pradesh.html">🦁 Madhya Pradesh</a></li>
+        <li><a href="blog/kashmir.html">🏔️ Kashmir</a></li>
+        <li><a href="blog.html">Visa Guides</a></li>
+      </ul>
+    </li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="payment.html">Payment</a></li>
+    <li><a class="vp-book" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 Book Now</a></li>
+  </ul>
+</nav>
 
   <section class="hero">
     <video class="hero-video" autoplay muted loop playsinline>
       <source src="images/intro_video.mp4" type="video/mp4" />
     </video>
-    <div class="hero-overlay"></div>
+    <div class="hero-overlay" style="background:linear-gradient(105deg,rgba(0,0,0,.68) 0%,rgba(0,0,0,.52) 29%,rgba(0,0,0,.16) 58%,rgba(0,0,0,.02) 100%) !important;"></div>
     <div class="hero-content">
       <div class="hero-badge">✈️ Since 2019 · Trusted Travel Partner</div>
       <h1>Dream. Click.<em>Travel.</em></h1>
@@ -264,6 +294,71 @@
     <span class="service-tag">🪪 Visa Assistance</span>
   </div>
 
+<!-- VacationPe quarter wheel v5 cinematic start -->
+<section id="vp-quarter" data-mood="summer" aria-label="Seasonal travel inspiration">
+ <div class="vq-frame">
+  <div class="vq-scene is-active"><img src="images/maldives.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/maldives.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
+<div class="vq-scene"><img src="images/indonesia.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/bali.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
+<div class="vq-scene"><img src="images/singapore.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/singapore.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
+<div class="vq-scene"><img src="images/switzerland.jpeg" alt="" decoding="async" draggable="false"><video muted playsinline preload="none" data-src="videos/vp-cinematic-v1/switzerland.mp4" aria-hidden="true" disablepictureinpicture disableremoteplayback></video></div>
+  <div class="vq-tint" aria-hidden="true"></div>
+  <button type="button" class="vq-wheel" aria-label="Maldives, summer escape. Show next destination">
+   <span class="vq-glass" aria-hidden="true"></span>
+   <svg class="vq-svg" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><defs><linearGradient id="vq-g0" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#a3fff1" stop-opacity=".95"/><stop offset="1" stop-color="#17a99e" stop-opacity=".76"/></linearGradient>
+<linearGradient id="vq-g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#ffe0b0" stop-opacity=".95"/><stop offset="1" stop-color="#d67a37" stop-opacity=".76"/></linearGradient>
+<linearGradient id="vq-g2" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#c4d9ff" stop-opacity=".95"/><stop offset="1" stop-color="#4777c8" stop-opacity=".76"/></linearGradient>
+<linearGradient id="vq-g3" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#e6fbff" stop-opacity=".95"/><stop offset="1" stop-color="#75b6d1" stop-opacity=".76"/></linearGradient></defs><g class="vq-rotor"><path class="vq-arrow" d="M 356.51 381.32 A 357 357 0 0 0 122.10 64.53 L 130.65 41.04 L 5.51 84.05 L 85.51 165.08 L 93.71 142.52 A 274 274 0 0 1 273.62 385.66 Z" fill="url(#vq-g0)" transform="rotate(0 0 400)"/>
+<path class="vq-arrow" d="M 356.51 381.32 A 357 357 0 0 0 122.10 64.53 L 130.65 41.04 L 5.51 84.05 L 85.51 165.08 L 93.71 142.52 A 274 274 0 0 1 273.62 385.66 Z" fill="url(#vq-g1)" transform="rotate(90 0 400)"/>
+<path class="vq-arrow" d="M 356.51 381.32 A 357 357 0 0 0 122.10 64.53 L 130.65 41.04 L 5.51 84.05 L 85.51 165.08 L 93.71 142.52 A 274 274 0 0 1 273.62 385.66 Z" fill="url(#vq-g2)" transform="rotate(180 0 400)"/>
+<path class="vq-arrow" d="M 356.51 381.32 A 357 357 0 0 0 122.10 64.53 L 130.65 41.04 L 5.51 84.05 L 85.51 165.08 L 93.71 142.52 A 274 274 0 0 1 273.62 385.66 Z" fill="url(#vq-g3)" transform="rotate(270 0 400)"/></g></svg>
+   <span class="vq-copy"><span class="vq-name">Maldives</span><span class="vq-season">Summer escape</span><span class="vq-line"></span></span>
+  </button>
+  <button class="vq-pause" type="button" aria-label="Pause automatic rotation and video" title="Pause automatic rotation and video"><span aria-hidden="true">Ⅱ</span></button>
+  <span class="vq-sr" aria-live="polite"></span>
+ </div>
+</section>
+<script>
+(()=>{'use strict';
+ const root=document.getElementById('vp-quarter');if(!root)return;
+ const q=s=>root.querySelector(s),scenes=Array.from(root.querySelectorAll('.vq-scene')),videos=scenes.map(s=>s.querySelector('video'));
+ const wheel=q('.vq-wheel'),pause=q('.vq-pause'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+ const items=[['summer','Maldives','Summer escape'],['sunset','Bali, Indonesia','Golden-hour escape'],['night','Singapore','After dark'],['alpine','Switzerland','Alpine escape']];
+ let current=0,angle=0,timer=null,visible=false,playing=!motion.matches;
+ const active=()=>playing&&visible&&!document.hidden;
+ function fallbackTimer(ms){clearTimeout(timer);timer=null;if(active())timer=setTimeout(()=>advance(false),ms);}
+ function sync(){
+  clearTimeout(timer);timer=null;
+  const label=playing?'Pause automatic rotation and video':'Resume automatic rotation and video';
+  pause.firstElementChild.textContent=playing?'Ⅱ':'▶';pause.setAttribute('aria-label',label);pause.title=label;
+  videos.forEach((v,i)=>{if(i!==current||!active())v.pause();});
+  if(!active())return;
+  const v=videos[current];fallbackTimer(15000);
+  if(v.dataset.failed==='yes')return;
+  if(!v.getAttribute('src')){v.src=v.dataset.src;v.muted=true;v.preload='auto';}
+  if(v.ended)v.currentTime=0;
+  v.muted=true;const p=v.play();if(p)p.catch(()=>{if(v===videos[current]&&active())fallbackTimer(12000);});
+ }
+ function advance(manual){
+  const previous=videos[current];previous.pause();
+  current=(current+1)%items.length;angle-=90;
+  const [mood,name,season]=items[current];root.dataset.mood=mood;wheel.style.setProperty('--vq-angle',angle+'deg');
+  scenes.forEach((s,i)=>s.classList.toggle('is-active',i===current));
+  q('.vq-name').textContent=name;q('.vq-season').textContent=season;wheel.setAttribute('aria-label',name+', '+season+'. Show next destination');
+  if(manual)q('.vq-sr').textContent=name+', '+season;
+  const v=videos[current];v.classList.remove('vq-playing');if(v.readyState>0)v.currentTime=0;
+  sync();
+ }
+ videos.forEach((v,i)=>{
+  v.addEventListener('playing',()=>{if(i!==current||!active()){v.pause();return;}v.classList.add('vq-playing');fallbackTimer(Math.max(1000,(Number.isFinite(v.duration)?v.duration-v.currentTime:12)*1000+3000));});
+  v.addEventListener('ended',()=>{if(i===current&&active())advance(false);});
+  v.addEventListener('error',()=>{v.dataset.failed='yes';v.classList.remove('vq-playing');if(i===current&&active())fallbackTimer(12000);});
+ });
+ wheel.addEventListener('click',()=>advance(true));pause.addEventListener('click',()=>{playing=!playing;sync();});document.addEventListener('visibilitychange',sync);
+ if(motion.addEventListener)motion.addEventListener('change',e=>{if(e.matches){playing=false;sync();}});
+ if('IntersectionObserver'in window){new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:.15}).observe(root);}else{visible=true;sync();}sync();
+})();
+</script>
+<!-- VacationPe quarter wheel v5 cinematic end -->
   <!-- DESTINATIONS -->
   <section class="section" style="background:#fff;">
     <div class="section-header">
@@ -283,7 +378,7 @@
         <div class="dest-card-body"><h4>Thailand</h4><p>Temples, beaches &amp; street food</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Malaysia">
-        <div class="dest-card-img"><img src="https://images.unsplash.com/photo-1526083798706-7cd7e3f45c9b?w=600&h=400&fit=crop&auto=format&q=80" alt="Malaysia" loading="lazy" /></div>
+        <div class="dest-card-img"><img src="images/malaysia.jpeg" alt="Malaysia" loading="lazy" /></div>
         <div class="dest-card-body"><h4>Malaysia</h4><p>Culture, rainforests &amp; Petronas</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Singapore">
@@ -291,7 +386,7 @@
         <div class="dest-card-body"><h4>Singapore</h4><p>Futuristic city-state wonder</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Dubai">
-        <div class="dest-card-img"><img src="https://images.unsplash.com/photo-1519451241324-20b4ea2c4220?w=600&h=400&fit=crop&auto=format&q=80" alt="Dubai" loading="lazy" /></div>
+        <div class="dest-card-img"><img src="images/uae.jpeg" alt="Dubai" loading="lazy" /></div>
         <div class="dest-card-body"><h4>Dubai</h4><p>Desert luxury &amp; skyline views</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Bali">
@@ -299,7 +394,7 @@
         <div class="dest-card-body"><h4>Bali</h4><p>Tropical paradise &amp; temples</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Mauritius">
-        <div class="dest-card-img"><img src="https://images.unsplash.com/photo-1541480601022-2308c0f02487?w=600&h=400&fit=crop&auto=format&q=80" alt="Mauritius" loading="lazy" /></div>
+        <div class="dest-card-img"><img src="images/mauritius.jpeg" alt="Mauritius" loading="lazy" /></div>
         <div class="dest-card-body"><h4>Mauritius</h4><p>Pristine beaches &amp; lagoons</p></div>
       </a>
       <a class="dest-card" href="contact.html?dest=Maldives">
@@ -313,14 +408,14 @@
     </div>
 
     <div id="tab-dom" class="tab-content dest-grid">
-      <a class="dest-card" href="contact.html?dest=Goa"><div class="dest-card-img"><img src="images/goa.jpeg" alt="Goa" /></div><div class="dest-card-body"><h4>Goa</h4><p>Beaches, sun &amp; vibrant nights</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Rajasthan"><div class="dest-card-img"><img src="images/rajasthan.jpeg" alt="Rajasthan" /></div><div class="dest-card-body"><h4>Rajasthan</h4><p>Forts, palaces &amp; desert safari</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Kashmir"><div class="dest-card-img"><img src="images/kashmir.jpeg" alt="Kashmir" /></div><div class="dest-card-body"><h4>Kashmir</h4><p>Heaven on Earth</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Kerala"><div class="dest-card-img"><img src="images/kerala.jpeg" alt="Kerala" /></div><div class="dest-card-body"><h4>Kerala</h4><p>Backwaters &amp; spice gardens</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Himachal Pradesh"><div class="dest-card-img"><img src="images/himachal-pradesh.jpeg" alt="Himachal Pradesh" /></div><div class="dest-card-body"><h4>Himachal Pradesh</h4><p>Snow peaks &amp; valley retreats</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Madhya Pradesh"><div class="dest-card-img"><img src="images/madhya-pradesh.jpeg" alt="Madhya Pradesh" /></div><div class="dest-card-body"><h4>Madhya Pradesh</h4><p>Tigers, temples &amp; heritage</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Ladakh"><div class="dest-card-img"><img src="images/ladakh.jpeg" alt="Ladakh" /></div><div class="dest-card-body"><h4>Ladakh</h4><p>Moonscapes &amp; monastery trails</p></div></a>
-      <a class="dest-card" href="contact.html?dest=Uttarakhand"><div class="dest-card-img"><img src="images/uttarakhand.jpeg" alt="Uttarakhand" /></div><div class="dest-card-body"><h4>Uttarakhand</h4><p>Yoga, Ganga &amp; Himalayan treks</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Goa"><div class="dest-card-img"><img src="images/domestic/goa.jpg" alt="Goa" /></div><div class="dest-card-body"><h4>Goa</h4><p>Beaches, sun &amp; vibrant nights</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Rajasthan"><div class="dest-card-img"><img src="images/domestic/rajasthan.jpg" alt="Rajasthan" /></div><div class="dest-card-body"><h4>Rajasthan</h4><p>Forts, palaces &amp; desert safari</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Kashmir"><div class="dest-card-img"><img src="images/domestic/kashmir.jpg" alt="Kashmir" /></div><div class="dest-card-body"><h4>Kashmir</h4><p>Heaven on Earth</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Kerala"><div class="dest-card-img"><img src="images/domestic/kerala.jpg" alt="Kerala" /></div><div class="dest-card-body"><h4>Kerala</h4><p>Backwaters &amp; spice gardens</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Himachal Pradesh"><div class="dest-card-img"><img src="images/domestic/himachal-pradesh.jpg" alt="Himachal Pradesh" /></div><div class="dest-card-body"><h4>Himachal Pradesh</h4><p>Snow peaks &amp; valley retreats</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Madhya Pradesh"><div class="dest-card-img"><img src="images/domestic/madhya-pradesh.jpg" alt="Madhya Pradesh" /></div><div class="dest-card-body"><h4>Madhya Pradesh</h4><p>Tigers, temples &amp; heritage</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Ladakh"><div class="dest-card-img"><img src="images/domestic/ladakh.jpg" alt="Ladakh" /></div><div class="dest-card-body"><h4>Ladakh</h4><p>Moonscapes &amp; monastery trails</p></div></a>
+      <a class="dest-card" href="contact.html?dest=Uttarakhand"><div class="dest-card-img"><img src="images/domestic/uttarakhand.jpg" alt="Uttarakhand" /></div><div class="dest-card-body"><h4>Uttarakhand</h4><p>Yoga, Ganga &amp; Himalayan treks</p></div></a>
     </div>
 
     <div id="tab-cruise" class="tab-content dest-grid">
@@ -381,11 +476,11 @@
       <p>Watch real experiences from our happy travellers</p>
     </div>
     <div class="video-grid">
-      <a class="video-thumb" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#0B2545,#1B7A6F)"><div class="play-btn">▶</div></a>
-      <a class="video-thumb" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#E07B39,#0B2545)"><div class="play-btn">▶</div></a>
-      <a class="video-thumb" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#1B7A6F,#0f1f30)"><div class="play-btn">▶</div></a>
-      <a class="video-thumb" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#13315C,#E07B39)"><div class="play-btn">▶</div></a>
-      <a class="video-thumb" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#0B2545,#F4A261)"><div class="play-btn">▶</div></a>
+      <a class="video-thumb" href="https://www.instagram.com/p/DZf17FAN1qr/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#14145b,#303080)" aria-label="Open Instagram client story 1 (new tab)"><img class="vp-ig-cover" src="images/vp-instagram-1.jpg" alt="" loading="lazy" decoding="async"><div class="play-btn" aria-hidden="true">▶</div><span class="vp-ig-caption">View on Instagram</span></a>
+      <a class="video-thumb" href="https://www.instagram.com/reel/CStmVbRI3It/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#862c32,#14145b)" aria-label="Open Instagram client story 2 (new tab)"><img class="vp-ig-cover" src="images/vp-instagram-2.jpg" alt="" loading="lazy" decoding="async"><div class="play-btn" aria-hidden="true">▶</div><span class="vp-ig-caption">View on Instagram</span></a>
+      <a class="video-thumb" href="https://www.instagram.com/reel/CSmCNGIosrp/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#303080,#10103c)" aria-label="Open Instagram client story 3 (new tab)"><img class="vp-ig-cover" src="images/vp-instagram-3.jpg" alt="" loading="lazy" decoding="async"><div class="play-btn" aria-hidden="true">▶</div><span class="vp-ig-caption">View on Instagram</span></a>
+      <a class="video-thumb" href="https://www.instagram.com/p/CSMxbZyI08j/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#24247a,#862c32)" aria-label="Open Instagram client story 4 (new tab)"><img class="vp-ig-cover" src="images/vp-instagram-4.jpg" alt="" loading="lazy" decoding="async"><div class="play-btn" aria-hidden="true">▶</div><span class="vp-ig-caption">View on Instagram</span></a>
+      <a class="video-thumb" href="https://www.instagram.com/reel/CSIhRfNIlpz/" target="_blank" rel="noopener noreferrer" style="background:linear-gradient(135deg,#14145b,#f4b9ae)" aria-label="Open Instagram client story 5 (new tab)"><img class="vp-ig-cover" src="images/vp-instagram-5.jpg" alt="" loading="lazy" decoding="async"><div class="play-btn" aria-hidden="true">▶</div><span class="vp-ig-caption">View on Instagram</span></a>
     </div>
   </section>
 
@@ -398,53 +493,21 @@
     </div>
   </section>
 
-  <footer>
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <div class="logo">Vacation<span style="color:var(--accent)">Pe</span><small>Dream.. Click.. Travel..</small></div>
-        <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
-        <p style="margin-top:10px;">📍 Jaipur, Rajasthan, India</p>
-        <div class="social-links">
-          <a class="social-link" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a>
-          <a class="social-link" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a>
-          <a class="social-link" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h5>Quick Links</h5>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="destinations.html">Destinations</a></li>
-          <li><a href="blog.html">Blog</a></li>
-          <li><a href="about.html">About Us</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="payment.html">Payment</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5>Our Services</h5>
-        <ul>
-          <li><a href="#">Holiday Packages</a></li>
-          <li><a href="#">Flight Booking</a></li>
-          <li><a href="#">Hotel Reservation</a></li>
-          <li><a href="#">Travel Insurance</a></li>
-          <li><a href="#">Forex Services</a></li>
-          <li><a href="#">Visa Assistance</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h5>Contact Us</h5>
-        <ul>
-          <li><a href="tel:+919998952926">📞 +91 9998952926</a></li>
-          <li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li>
-          <li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li>
-        </ul>
-      </div>
+  <footer class="vp-footer">
+  <div class="vp-footer-grid">
+    <div><a class="vp-logo vp-footer-logo" href="index.html"><img class="vp-brand-image" src="images/vacationpe-brand-logo.png" alt="VacationPe" width="220" height="40" data-vp-brand-sizing="v2" style="display:block !important; width:220px !important; max-width:100% !important; height:auto !important; max-height:48px !important; object-fit:contain; flex:none; background:#fff; border-radius:7px; padding:5px; box-sizing:border-box;"><small>Dream.. Click.. Travel..</small></a>
+      <p>VacationPe is a Jaipur-based travel company backed by 13+ years of industry expertise. One call, and your dream vacation is in motion.</p>
+      <p>📍 Jaipur, Rajasthan, India</p>
+      <div class="vp-social"><a aria-label="WhatsApp" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬</a><a aria-label="Instagram" href="https://www.instagram.com/vacationpe/" target="_blank" rel="noopener noreferrer">📸</a><a aria-label="Facebook" href="https://www.facebook.com/VacationPe/" target="_blank" rel="noopener noreferrer">📘</a></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</span>
-    </div>
-  </footer>
+    <div><h5>Quick Links</h5><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="destinations.html">Destinations</a></li><li><a href="visa.html">Visa</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="payment.html">Payment</a></li></ul></div>
+    <div><h5>Our Services</h5><ul><li>Holiday Packages</li><li>Flight Booking</li><li>Hotel Reservation</li><li>Travel Insurance</li><li>Forex Services</li><li><a href="visa.html">Visa Assistance</a></li></ul></div>
+    <div><h5>Contact Us</h5><ul><li><a href="tel:+919998952926">📞 +91 9998952926</a></li><li><a href="mailto:info@vacationpe.com">✉️ info@vacationpe.com</a></li><li><a href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a></li></ul></div>
+  </div>
+  
+  <div class="vp-footer-bottom">© 2026 VacationPe. All Rights Reserved. | Founded by Bajrang Singh Shekhawat | Est. 2019</div>
+<p style="text-align:center;font-size:12px;padding:8px 0;margin:0"><a style="color:inherit" href="domestic-photo-credits.html">Domestic photo credits</a></p>
+</footer>
 
   <a class="wa-float" href="https://api.whatsapp.com/send?phone=919998952926" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">💬</a>
 
@@ -480,27 +543,6 @@
         document.getElementById(btn.dataset.tab).classList.add('active');
       });
     });
-
-    // Hamburger
-    document.querySelector('.hamburger').addEventListener('click', () => {
-      const links = document.querySelector('.nav-links');
-      links.style.display = links.style.display === 'flex' ? 'none' : 'flex';
-    });
-
-   // Blog dropdown toggle (all screen sizes)
-const blogToggle = document.getElementById('blogToggle');
-const blogDropdown = blogToggle.closest('.nav-item-dropdown');
-
-blogToggle.addEventListener('click', function(e) {
-  e.preventDefault();
-  e.stopPropagation();
-  blogDropdown.classList.toggle('open');
-});
-
-// Close when clicking outside
-document.addEventListener('click', function() {
-  blogDropdown.classList.remove('open');
-});
-  </script>
+</script>
 </body>
 </html>
